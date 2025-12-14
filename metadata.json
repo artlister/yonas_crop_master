@@ -1,0 +1,5 @@
+{
+  "name": "CropMaster Pro",
+  "description": "A high-performance bulk image cropping tool optimized for aesthetics and speed. Crop up to 50 images simultaneously to specific aspect ratios without stretching, ensuring even resolutions for maximum compatibility.",
+  "requestFramePermissions": []
+}
